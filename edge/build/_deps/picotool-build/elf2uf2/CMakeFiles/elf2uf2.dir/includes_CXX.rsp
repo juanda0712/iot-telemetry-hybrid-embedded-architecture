@@ -1,0 +1,1 @@
+-IC:/Users/JuanDa/DOCUME~1/PROYEC~1/edge/build/_deps/PICOTO~2/elf2uf2 -IC:/Users/JuanDa/DOCUME~1/PROYEC~1/edge/build/_deps/PICOTO~2/elf -IC:/Users/JuanDa/DOCUME~1/PROYEC~1/edge/build/_deps/PICOTO~2/errors -isystem "C:/pico-sdk/src/common/boot_uf2_headers/include"

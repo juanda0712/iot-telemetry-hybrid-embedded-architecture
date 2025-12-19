@@ -1,0 +1,7 @@
+C:/Users/JuanDa/Documents/proyectos personales/edge/build/_deps/picotool/picotool.exe
+C:/Users/JuanDa/Documents/proyectos personales/edge/build/_deps/picotool/picotoolTargets.cmake
+C:/Users/JuanDa/Documents/proyectos personales/edge/build/_deps/picotool/picotoolTargets-release.cmake
+C:/Users/JuanDa/Documents/proyectos personales/edge/build/_deps/picotool/picotoolConfig.cmake
+C:/Users/JuanDa/Documents/proyectos personales/edge/build/_deps/picotool/picotoolConfigVersion.cmake
+C:/Users/JuanDa/Documents/proyectos personales/edge/build/_deps/picotool/enc_bootloader.elf
+C:/Users/JuanDa/Documents/proyectos personales/edge/build/_deps/picotool/enc_bootloader_mbedtls.elf

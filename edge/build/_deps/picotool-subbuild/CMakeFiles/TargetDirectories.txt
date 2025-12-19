@@ -1,0 +1,3 @@
+C:/Users/JuanDa/Documents/proyectos personales/edge/build/_deps/picotool-subbuild/CMakeFiles/picotool-populate.dir
+C:/Users/JuanDa/Documents/proyectos personales/edge/build/_deps/picotool-subbuild/CMakeFiles/edit_cache.dir
+C:/Users/JuanDa/Documents/proyectos personales/edge/build/_deps/picotool-subbuild/CMakeFiles/rebuild_cache.dir
